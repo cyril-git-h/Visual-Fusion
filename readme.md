@@ -1,4 +1,4 @@
-# Visual Fusion — README
+# Visual Fusion
 
 **Visual Fusion** is a CLI tool that blends visual inputs (images) by extracting CLIP embeddings and using them to condition Stable Diffusion-style generation. The project supports multiple blending strategies (average, weighted, SLERP, Fourier phase fusion, PCA fusion) and offers both image-to-image *variation/fusion* and plain text prompt generation.
 
